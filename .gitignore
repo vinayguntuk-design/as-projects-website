@@ -1,0 +1,8 @@
+Referances/
+assets/pdf-images/
+assets/reference-contact-sheet.jpg
+node_modules/
+.vite/
+dist/
+.DS_Store
+Thumbs.db
